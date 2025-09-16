@@ -5,7 +5,8 @@ html {
 
 h1 {
   text-align: center;
-  color: #777
+  color: #777;
+  text-decoration: underline;
 }
 
 #counter {
