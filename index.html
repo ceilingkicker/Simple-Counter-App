@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <link rel="stylesheet" href="style.css">
+  </head>
+    <body>
+      <main>
+        <h1>Counter App</h1>
+        <div id="counter">
+          <button id="decrementButton">-</button>
+          <span id="numberDisplay">0</span>
+          <button id="incrementButton">+</button>
+          <button id="resetButton">Reset</button>
+        </div>
+      </main>
+      <script>
+        const decrementButton = document.getElementById('decrementButton');
+        const incrementButton = document.getElementById('incrementButton');
+        const numberDisplay = document.getElementById('numberDisplay');
+        const resetButton = document.getElementById('resetButton');
+
+        let currentNumber = 0;
+
+        numberDisplay.textContent = currentNumber;
+
+        decrementButton.addEventListener('click', () => {
+          if (currentNumber > 0) 
+          currentNumber--;
+          numberDisplay.textContent = currentNumber;
+          }
+        })
+
+        incrementButton.addEventListener('click', () => {
+          currentNumber++;
+          numberDisplay.textContent = currentNumber;
+        })
+
+        resetButton.addEventListener('click', () => {
+          currentNumber = 0;
+          numberDisplay.textContent = currentNumber;
+        })
+        
+      </script>
+    </body>
+  
+</html>
